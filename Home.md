@@ -4,10 +4,14 @@
 
 -----
 
+## Single - Page & Post
+
+-----
+
 <table>
 	<tr>
-		<td style="text-align:center;"> <span> Single Post </span> </td>
-		<td style="text-align:center;"> <span> Single Page </span> </td>
+		<td> <span style="text-align:center;"> Single Post </span> </td>
+		<td> <span style="text-align:center;"> Single Page </span> </td>
 	</tr>
 	<tr>
 		<td> <a href="http://i.imgur.com/eroIWCT.jpg" ><img src="http://i.imgur.com/eroIWCT.jpg" /> </a> </td>
@@ -16,9 +20,26 @@
 </table>
 <table>
 	<tr>
-		<td style="text-align:center;"> <span> Archive - Category </span> </td>
-		<td style="text-align:center;"> <span> Archive - Month </span> </td>
-		<td style="text-align:center;"> <span> Archive - Author </span> </td>
+		<td> <span style="text-align:center;"> Page - 404 </span> </td>
+		<td> <span style="text-align:center;"> Page - Search </span> </td>
+	</tr>
+	<tr>
+		<td> <a href="http://i.imgur.com/qsgePPF.jpg" ><img src="http://i.imgur.com/qsgePPF.jpg" /> </a> </td>
+		<td> <a href="http://i.imgur.com/ebmXEXY.jpg" ><img src="http://i.imgur.com/ebmXEXY.jpg" /> </a> </td>
+	</tr>
+</table>
+
+-----
+
+## Archive - Category, Month & Author
+
+-----
+
+<table>
+	<tr>
+		<td> <span style="text-align:center;"> Archive - Category </span> </td>
+		<td> <span style="text-align:center;"> Archive - Month </span> </td>
+		<td> <span style="text-align:center;"> Archive - Author </span> </td>
 	</tr>
 	<tr>
 		<td> <a href="http://i.imgur.com/qUPgIut.jpg" ><img src="http://i.imgur.com/qUPgIut.jpg" /> </a> </td>
@@ -26,13 +47,5 @@
 		<td> <a href="http://i.imgur.com/XCOhM5l.jpg" ><img src="http://i.imgur.com/XCOhM5l.jpg" /> </a> </td>
 	</tr>
 </table>
-<table>
-	<tr>
-		<td style="text-align:center;"> <span> Page - 404 </span> </td>
-		<td style="text-align:center;"> <span> Page - Search </span> </td>
-	</tr>
-	<tr>
-		<td> <a href="http://i.imgur.com/qsgePPF.jpg" ><img src="http://i.imgur.com/qsgePPF.jpg" /> </a> </td>
-		<td> <a href="http://i.imgur.com/ebmXEXY.jpg" ><img src="http://i.imgur.com/ebmXEXY.jpg" /> </a> </td>
-	</tr>
-</table>
+
+-----
