@@ -14,8 +14,8 @@
 		<td> <span style="text-align:center;"> Single Page </span> </td>
 	</tr>
 	<tr>
-		<td> <a href="http://i.imgur.com/eroIWCT.jpg" ><img src="http://i.imgur.com/eroIWCT.jpg" /> </a> </td>
-		<td> <a href="http://i.imgur.com/VSnC36H.jpg" ><img src="http://i.imgur.com/VSnC36H.jpg" /> </a> </td>
+		<td> <a target="_blank" href="http://i.imgur.com/eroIWCT.jpg" ><img src="http://i.imgur.com/eroIWCT.jpg" /> </a> </td>
+		<td> <a target="_blank" href="http://i.imgur.com/VSnC36H.jpg" ><img src="http://i.imgur.com/VSnC36H.jpg" /> </a> </td>
 	</tr>
 </table>
 <table>
@@ -24,8 +24,8 @@
 		<td> <span style="text-align:center;"> Page - Search </span> </td>
 	</tr>
 	<tr>
-		<td> <a href="http://i.imgur.com/qsgePPF.jpg" ><img src="http://i.imgur.com/qsgePPF.jpg" /> </a> </td>
-		<td> <a href="http://i.imgur.com/ebmXEXY.jpg" ><img src="http://i.imgur.com/ebmXEXY.jpg" /> </a> </td>
+		<td> <a target="_blank" href="http://i.imgur.com/qsgePPF.jpg" ><img src="http://i.imgur.com/qsgePPF.jpg" /> </a> </td>
+		<td> <a target="_blank" href="http://i.imgur.com/ebmXEXY.jpg" ><img src="http://i.imgur.com/ebmXEXY.jpg" /> </a> </td>
 	</tr>
 </table>
 
@@ -42,9 +42,9 @@
 		<td> <span style="text-align:center;"> Archive - Author </span> </td>
 	</tr>
 	<tr>
-		<td> <a href="http://i.imgur.com/qUPgIut.jpg" ><img src="http://i.imgur.com/qUPgIut.jpg" /> </a> </td>
-		<td> <a href="http://i.imgur.com/scKxnQ1.jpg" ><img src="http://i.imgur.com/scKxnQ1.jpg" /> </a> </td>
-		<td> <a href="http://i.imgur.com/XCOhM5l.jpg" ><img src="http://i.imgur.com/XCOhM5l.jpg" /> </a> </td>
+		<td> <a target="_blank" href="http://i.imgur.com/qUPgIut.jpg" ><img src="http://i.imgur.com/qUPgIut.jpg" /> </a> </td>
+		<td> <a target="_blank" href="http://i.imgur.com/scKxnQ1.jpg" ><img src="http://i.imgur.com/scKxnQ1.jpg" /> </a> </td>
+		<td> <a target="_blank" href="http://i.imgur.com/XCOhM5l.jpg" ><img src="http://i.imgur.com/XCOhM5l.jpg" /> </a> </td>
 	</tr>
 </table>
 
