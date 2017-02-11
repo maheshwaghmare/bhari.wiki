@@ -8,7 +8,7 @@ Here, Yo'll see all the Bhari Theme customizations. Below is the list of all pos
 
 ## # Scripts & Styles ( CSS & JS files ):
 
-To load website as fast as possible we combined & minified ( CSS & JS ) files.
+To load website as fast as possible We load the combined & minified ( CSS & JS ) files.
 
 >[NOTE: If you want to load unminified assets ( CSS & JS ) files then set 'SCRIPT_DEBUG' to true in your **wp-congig.php** file.]
 >Copy below line and paste it in your wp-config.php file.
