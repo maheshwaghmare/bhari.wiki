@@ -2,7 +2,8 @@
 
 Here, Yo'll see all the Bhari Theme customizations. Below is the list of all possible customizations.
 
-- [Scripts & Styles](https://github.com/maheshwaghmare/bhari/wiki/Customization#-scripts--styles--css--js-files-):
+- [Font Awesome Support](https://github.com/maheshwaghmare/bhari/wiki/Customization#-scripts--styles--css--js-files-)
+- [Debugging Assets ( Scripts & Styles )](https://github.com/maheshwaghmare/bhari/wiki/Customization#-scripts--styles--css--js-files-)
 
 -----
 
