@@ -4,6 +4,8 @@
 
 Bhari Theme provide actions & filters wherever possible to customize the theme.
 
+-----
+
 ### # Filters
 
 - <a href="#bhari_custom_background_args">bhari_custom_background_args</a>
@@ -12,27 +14,6 @@ Bhari Theme provide actions & filters wherever possible to customize the theme.
 - <a href="#bhari_theme_defaults">bhari_theme_defaults</a>
 - <a href="#bhari_theme_defaults_after_parse_args">bhari_theme_defaults_after_parse_args</a>
 - <a href="#bhari_post_meta_args">bhari_post_meta_args</a>
-
-#### Custom Background Args
-Use filter _bhari_custom_background_args_ for *Custom Background Args*.
-
-#### Content Width
-Use filter _bhari_content_width_ for *Content Width*.
-
-#### Custom Header Args
-Use filter _bhari_custom_header_args_ for *Custom Header Args*.
-
-#### Theme Defaults
-Use filter _bhari_theme_defaults_ for *Theme Defaults*.
-
-#### Theme Defaults After Parse Args
-Use filter _bhari_theme_defaults_after_parse_args_ for *Theme Defaults After Parse Args*.
-
-#### Post Meta Args
-Use filter _bhari_post_meta_args_ for *Post Meta Args*.
-
-
-------
 
 ### # Actions
 
@@ -74,6 +55,32 @@ Use filter _bhari_post_meta_args_ for *Post Meta Args*.
 - <a href="#bhari_pagination_after">bhari_pagination_after</a>
 - <a href="#bhari_comments_template_before">bhari_comments_template_before</a>
 - <a href="#bhari_comments_template_after">bhari_comments_template_after</a>
+
+-----
+
+### # Filters
+
+#### Custom Background Args
+Use filter _bhari_custom_background_args_ for *Custom Background Args*.
+
+#### Content Width
+Use filter _bhari_content_width_ for *Content Width*.
+
+#### Custom Header Args
+Use filter _bhari_custom_header_args_ for *Custom Header Args*.
+
+#### Theme Defaults
+Use filter _bhari_theme_defaults_ for *Theme Defaults*.
+
+#### Theme Defaults After Parse Args
+Use filter _bhari_theme_defaults_after_parse_args_ for *Theme Defaults After Parse Args*.
+
+#### Post Meta Args
+Use filter _bhari_post_meta_args_ for *Post Meta Args*.
+
+------
+
+### # Actions
 
 #### Bhari Html Before
 Use action _bhari_html_before_ for website *Html Before*
