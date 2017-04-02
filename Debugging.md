@@ -1,4 +1,4 @@
-# **Bhari Theme** Customization:
+# **Bhari Theme** Debugging:
 
 Here, Yo'll see all the Bhari Theme customizations. Below is the list of all possible customizations.
 
