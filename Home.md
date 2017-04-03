@@ -4,3 +4,6 @@
 
 -----
 
+> As a blogger you can also suggest the features which are useful for bloggers.
+Add your suggestions in comment in article https://bharidoc.wordpress.com/2017/04/02/suggessions/
+
