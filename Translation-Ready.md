@@ -22,7 +22,15 @@ For more visit https://make.wordpress.org/polyglots/handbook/tools/other-transla
 -----
 
 ## I18N Languages List
-Do you want to make Bhari Theme in your own language? Select your language and do it.
+
+Do you want to make Bhari Theme in your own language?
+
+Visit Bhari Theme <a href="https://translate.wordpress.org/projects/wp-themes/bhari/">translations page</a>.
+
+
+Or
+
+Select your language and do it.
 
 - <a href="https://translate.wordpress.org/locale/en-gb/default/wp-themes/bhari">English (UK)</a>
 - <a href="https://translate.wordpress.org/locale/en-au/default/wp-themes/bhari">English (Australia)</a>
