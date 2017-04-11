@@ -9,6 +9,15 @@ Site: <a href="https://bharidoc.wordpress.com/" target="_blank" rel="nofollow no
 
 ---
 
+## Videos Tutorials:
+- <a href="#user-content--how-to-change-container-from-customizer">How To change `Container` from customizer?</a>
+- <a href="#user-content--how-to-change-header-background-image-from-customizer">How To change `Header Background Image` from customizer?</a>
+- <a href="#user-content--how-to-change-sidebar-from-customizer">How To change `Sidebar` from customizer?</a>
+- <a href="#user-content--how-to-change-background-color-from-customizer">How To change `Background Color` from customizer?</a>
+- <a href="#user-content--how-to-change-background-image-from-customizer">How To change `Background Image` from customizer?</a>
+
+---
+
 ## # How To change `Container` from customizer?
 We have `Container` option in WordPress customizer. By using `Container` option you can change the website container.
 To know how it works. <small>Please check below short `1 Minute short video`.</small>
