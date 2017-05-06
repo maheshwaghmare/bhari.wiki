@@ -1,4 +1,4 @@
-> Bhari theme provide few customization option in WordPress customizer.
+> Bhari theme provide few customizer option in WordPress customizer.
 
 ## Options
 
