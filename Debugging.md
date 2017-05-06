@@ -24,8 +24,8 @@ Below is the list of assets which load **Bhari Theme** on **FRONT END** & on **B
 **CSS**
 <table>
 	<tbody><tr>
-		<th colspan="2">define('SCRIPT_DEBUG', false)</th>
-		<th colspan="2">define('SCRIPT_DEBUG', true)</th>
+		<th colspan="2">SCRIPT_DEBUG is False</th>
+		<th colspan="2">SCRIPT_DEBUG is True</th>
 	</tr><tr>
 		<th>Minified</th>
 		<th>RTL</th>
@@ -46,8 +46,8 @@ Below is the list of assets which load **Bhari Theme** on **FRONT END** & on **B
 **JS**
 <table>
 	<tbody><tr>
-		<th>define('SCRIPT_DEBUG', false)</th>
-		<th>define('SCRIPT_DEBUG', true)</th>
+		<th>SCRIPT_DEBUG is False</th>
+		<th>SCRIPT_DEBUG is True</th>
 	</tr><tr>
 		<td rowspan="2">style.min.js</td>
 		<td>navigation.js</td>
@@ -64,8 +64,8 @@ Below is the list of assets which load **Bhari Theme** on **FRONT END** & on **B
 
 <table>
 	<tbody><tr>
-		<th>define('SCRIPT_DEBUG', false)</th>
-		<th>define('SCRIPT_DEBUG', true)</th>
+		<th>SCRIPT_DEBUG is False</th>
+		<th>SCRIPT_DEBUG is True</th>
 	</tr><tr>
 		<th>Minified</th>
 		<th>Unminified</th>
@@ -95,8 +95,8 @@ Below is the list of assets which load **Bhari Theme** on **FRONT END** & on **B
 <table>
 	<tbody>
 	<tr>
-		<th>define('SCRIPT_DEBUG', false)</th>
-		<th>define('SCRIPT_DEBUG', true)</th>
+		<th>SCRIPT_DEBUG is False</th>
+		<th>SCRIPT_DEBUG is True</th>
 	</tr><tr>
 		<td>customizer.min.js</td>
 		<td>customizer.js</td>
