@@ -7,10 +7,16 @@ Below is the list of some useful features which are useful for __Bloggers__.
 
 ## Considered Features:
 
-- Breadcrumb
-- Social Share
+- Breadcrumb (WIP)
+- Social Share (Added)
 
 -----
+
+### Social Share
+Added social share (Twitter, Facebook & Google Plus) button's in the single post.
+
+Screenshot:
+<img src="http://i.imgur.com/xA7uI9E.png" />
 
 > As a blogger you can also suggest the features which are useful for bloggers.
 
