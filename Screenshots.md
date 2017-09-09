@@ -2,9 +2,9 @@
 
 ### List of screenshots: 
 
-- <a href="https://github.com/maheshwaghmare/bhari/wiki/Screenshots/_edit#single---page--post"> Single Post / Pages </a>
-- <a href="https://github.com/maheshwaghmare/bhari/wiki/Screenshots/_edit#archive---category-month--author"> Archive Pages </a>
-- <a href="https://github.com/maheshwaghmare/bhari/wiki/Screenshots/_edit#rtl"> RTL Support </a>
+- <a href="https://github.com/maheshwaghmare/bhari/wiki/Screenshots/#single---page--post"> Single Post / Pages </a>
+- <a href="https://github.com/maheshwaghmare/bhari/wiki/Screenshots/#archive---category-month--author"> Archive Pages </a>
+- <a href="https://github.com/maheshwaghmare/bhari/wiki/Screenshots/#rtl"> RTL Support </a>
 
 -----
 
